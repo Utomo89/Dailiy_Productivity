@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Daily Activity</title>
+  </head>
+  <body>
+    <div
+      class="container bg-gradient-to-tr from-slate-500 to-slate-800 min-h-screen"
+    >
+      <div class="title text-4xl font-bold text-center text-white py-8">
+        <span class="text-shadow-lg/70">Daily Activity Tracker</span>
+      </div>
+      <div class="card-container">
+        <div class="flex justify-center items-center">
+          <div
+            class="bg-white rounded-2xl shadow-lg overflow-hidden w-full max-w-3xl grid grid-cols-3 gap-4 p-6"
+          >
+            <div
+              class="col-span-1 flex flex-col items-center justify-center bg-gray-50 rounded-xl p-4 border border-gray-200"
+            >
+              <div class="text-3xl font-bold text-indigo-600 mb-2">
+                Task Tracker
+              </div>
+            </div>
+            <div
+              class="col-span-1 flex flex-col items-center justify-center bg-gray-50 rounded-xl p-4 border border-gray-200"
+            >
+              <div class="text-3xl font-bold text-green-600 mb-2">
+                Pomodoro Timer
+              </div>
+            </div>
+            <div
+              class="col-span-1 flex flex-col items-center justify-center bg-gray-50 rounded-xl p-4 border border-gray-200"
+            >
+              <div class="text-3xl font-bold text-blue-600 mb-2">
+                Habit Tracker
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="js/main.js"></script>
+</html>
